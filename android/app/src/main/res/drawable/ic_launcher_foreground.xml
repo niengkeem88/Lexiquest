@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Puzzle tile frame -->
+    <path
+        android:fillColor="#F8FAFC"
+        android:pathData="M34,26h40c4.42,0 8,3.58 8,8v40c0,4.42 -3.58,8 -8,8h-40c-4.42,0 -8,-3.58 -8,-8v-40c0,-4.42 3.58,-8 8,-8z" />
+    <!-- Stylized L + Q puzzle notch -->
+    <path
+        android:fillColor="#0F4C3A"
+        android:pathData="M42,38h9v24h15v8H42V38z" />
+    <path
+        android:fillColor="#D97706"
+        android:pathData="M62,38h8v8h-8z" />
+</vector>

@@ -1,0 +1,6 @@
+{
+  "name": "LexiQuest — Kotlin Trivia Puzzle for Android",
+  "description": "A Play-Store-ready Kotlin & Jetpack Compose trivia letter-puzzle Android game with interactive web preview, GitHub CI workflow, and Android Studio export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

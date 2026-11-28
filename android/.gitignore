@@ -1,0 +1,22 @@
+# Gradle & Android Studio
+.gradle/
+build/
+**/build/
+local.properties
+.idea/
+*.iml
+captures/
+.navigation/
+.cxx/
+
+# Release Signing Secrets (NEVER commit keystores or passwords)
+keystore.properties
+*.jks
+*.keystore
+*.pk8
+*.pem
+release-key/
+
+# OS & Misc
+.DS_Store
+Thumbs.db
