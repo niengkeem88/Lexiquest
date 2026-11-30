@@ -4,7 +4,7 @@ A Play-Store-ready **Kotlin & Jetpack Compose** trivia letter-puzzle game inside
 
 ## Project Structure
 
-- `android/` — Complete Android Studio Gradle project (Kotlin 2.0.21, Compose BOM, Material 3, Target SDK 35)
+- `android/` — Complete Android Studio Gradle project (Kotlin 2.0.21, Compose BOM, Material 3, Target SDK 36)
 - `.github/workflows/android-build.yml` — Automated GitHub Actions workflow that runs JUnit tests and builds `.apk` and `.aab` artifacts
 - `PRIVACY_POLICY.md` — Offline privacy policy ready for Google Play Console
 - `PLAY_STORE_CHECKLIST.md` — Step-by-step release checklist for Google Play submission
@@ -13,7 +13,7 @@ A Play-Store-ready **Kotlin & Jetpack Compose** trivia letter-puzzle game inside
 
 1. Clone this repository (or extract the downloaded Android project ZIP).
 2. Open **Android Studio** -> **File** -> **Open** -> select the `android/` folder.
-3. Wait for Gradle Sync (requires JDK 17 and Android SDK Platform 35).
+3. Wait for Gradle Sync (requires JDK 17 and Android SDK Platform 36).
 4. Click **Run** to test on an emulator or physical Android device.
 
 ## Building Signed `.aab` and `.apk` for Google Play

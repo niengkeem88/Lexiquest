@@ -398,7 +398,7 @@ export const AndroidGameSimulator: React.FC = () => {
         <div className="flex items-center justify-between bg-[#F7F7F5] px-6 pt-3 pb-2 text-xs font-medium text-slate-700">
           <span className="font-mono tabular-nums">9:41</span>
           <div className="h-3.5 w-3.5 rounded-full bg-slate-900" aria-hidden="true" />
-          <span className="font-mono text-[11px] tabular-nums">API 35</span>
+          <span className="font-mono text-[11px] tabular-nums">API 36</span>
         </div>
 
         {/* Viewport Screen */}

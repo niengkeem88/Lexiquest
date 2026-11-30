@@ -79,7 +79,7 @@ export default function App() {
           <div className="grid items-center gap-12 lg:grid-cols-[1.15fr_0.85fr]">
             <div className="max-w-xl">
               <div className="text-sm font-medium text-slate-500">
-                Kotlin 2.0 · Jetpack Compose · Material 3 · Target SDK 35
+                Kotlin 2.0 · Jetpack Compose · Material 3 · Target SDK 36
               </div>
 
               <h1 className="mt-4 font-display text-4xl font-bold tracking-tight text-slate-900 sm:text-5xl text-balance">
@@ -89,14 +89,14 @@ export default function App() {
               <p className="mt-5 text-lg leading-relaxed text-slate-600">
                 LexiQuest pairs general-knowledge clues with a tactile letter-tile unscrambler.
                 Players solve 40 curated puzzles across five topics in Classic, Survival, and Daily
-                modes — with zero ads, zero trackers, and full Android 15 compliance.
+                modes — with zero ads, zero trackers, and full Android 16 compliance.
               </p>
 
               {/* Key Technical Specs Strip */}
               <div className="mt-8 grid grid-cols-2 gap-6 border-y border-slate-200 py-6 sm:grid-cols-4">
                 <div>
                   <div className="font-display text-2xl font-bold text-slate-900 tabular-nums">
-                    API 35
+                    API 36
                   </div>
                   <div className="mt-0.5 text-xs text-slate-500">Target SDK</div>
                 </div>

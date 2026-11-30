@@ -30,7 +30,7 @@ fun PrivacyDialog(onDismiss: () -> Unit) {
                     style = MaterialTheme.typography.bodyMedium
                 )
                 Text(
-                    text = "Version 1.0.0 · Target SDK 35",
+                    text = "Version 1.0.1 · Target SDK 36",
                     style = MaterialTheme.typography.bodyMedium,
                     color = MaterialTheme.colorScheme.onSurfaceVariant
                 )

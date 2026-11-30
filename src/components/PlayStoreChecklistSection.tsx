@@ -11,7 +11,7 @@ interface ChecklistItem {
 const CHECKLIST_ITEMS: ChecklistItem[] = [
   {
     id: 'sdk35',
-    title: 'Target SDK 35 (Android 15) & Compile SDK 35',
+    title: 'Target SDK 36 (Android 16) & Compile SDK 36',
     detail: 'Meets Google Play Store mandatory target API level requirement in app/build.gradle.kts.',
     scope: 'Configured in Code',
   },

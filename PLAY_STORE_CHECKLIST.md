@@ -1,7 +1,7 @@
 # Google Play Store Readiness Checklist — LexiQuest
 
 ## Technical Requirements (Already Configured)
-- **Target API Level**: `targetSdk = 35` (Android 15) and `compileSdk = 35`.
+- **Target API Level**: `targetSdk = 36` (Android 16) and `compileSdk = 36`.
 - **64-Bit & App Bundle Splits**: Configured `bundle` splits for language, density, and ABI; pure Kotlin/JVM code ensures full 64-bit (`arm64-v8a`, `x86_64`) compliance.
 - **R8 Code Shrinking & Resource Shrinking**: Enabled in `release` build (`isMinifyEnabled = true`, `isShrinkResources = true`) with `SourceFile` and `LineNumberTable` preserved for Play Console crash symbolication.
 - **Edge-to-Edge & Predictive Back**: `enableEdgeToEdge()`, `WindowInsets.safeDrawing`, and `android:enableOnBackInvokedCallback="true"` configured for Android 14/15.
